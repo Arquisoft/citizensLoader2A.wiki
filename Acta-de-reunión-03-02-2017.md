@@ -11,9 +11,7 @@ Jonathan Vallés Robla (@UO231850)
 
 */
 
-- De acuerdo con el grupo de participants debemos cambiar tanto en nuestro mapeador como en nuestra tabla la columna dedicada a las contraseñas para utilizar contraseNa
-
-- También acordamos utilizar el wiki como un repositorio de notas, sobre cosas a ejecutar o cambiar por su facilidad de uso y poder copiar y pegar dando un cierto formato
+- De acuerdo con el grupo de participants decidimos utilizar una base de datos HSQLDB
 
 
 -Reparto de tareas inicial:
